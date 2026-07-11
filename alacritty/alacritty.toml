@@ -1,0 +1,32 @@
+[general]
+import = [
+  "~/.config/alacritty/themes/tokyonight.toml",
+]
+
+[env]
+TERM = "xterm-256color"
+
+[terminal]
+shell = "/usr/bin/zsh"
+
+[window]
+opacity = 0.92
+dynamic_padding = true
+padding = { x = 10, y = 10 }
+decorations = "Full"
+
+[window.dimensions]
+columns = 120
+lines = 40
+
+[font]
+size = 13
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+
+[cursor]
+style = { shape = "Beam", blinking = "On" }
+
+[selection]
+save_to_clipboard = true
